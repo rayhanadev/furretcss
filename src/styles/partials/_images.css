@@ -1,4 +1,31 @@
-img {
-	max-width: 100%;
+img,
+video,
+object,
+canvas {
 	height: auto;
+	max-width: 100%;
+}
+
+figure {
+	width: 100%;
+	display: flex;
+	align-content: center;
+	justify-content: center;
+	flex-wrap: wrap;
+	margin: 20px 0 20px 0;
+}
+
+figure img {
+	height: auto;
+	max-width: 80%;
+	margin: auto;
+}
+
+figure figcaption p {
+	flex-basis: 100%;
+	color: var(--primary-3);
+	font-size: 1.6rem;
+	line-height: 2.2rem;
+	text-align: center;
+	margin-top: 10px;
 }

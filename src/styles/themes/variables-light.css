@@ -1,13 +1,18 @@
+:before,
+:after,
 :root {
-	--color-strong: #000000;
-	--color-main: #434242;
-	--color-dim: #737373;
-	--accent-strong: #0676a2;
-	--accent-main: #7ddaff;
-	--accent-dim: #a8dff5;
-	--highlight-color: rgba(125, 218, 255, 0.8);
-	--selection-color: rgba(125, 218, 255, 0.2);
-	--background-dark: #e3e3e3;
-	--background-darker: #f3f3f3;
-	--background-darkest: #ffffff;
+	--primary-1: #14131e;
+	--primary-2: #272639;
+	--primary-3: #41405c;
+	--accent-1: #63accb;
+	--accent-2: #7ad3e9;
+	--accent-3: #ace3f0;
+	--background-1: #e3e3e3;
+	--background-2: #f3f3f3;
+	--background-3: #ffffff;
+	--highlight-color: rgba(122, 211, 233, 0.8);
+	--marked-color: rgba(227, 227, 227, 0.6);
+	--selection-color: rgba(122, 211, 233, 0.2);
+	--date-icon-filter: invert(73%) sepia(31%) saturate(593%) hue-rotate(158deg)
+		brightness(82%) contrast(92%);
 }
