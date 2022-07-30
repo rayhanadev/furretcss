@@ -1,7 +1,7 @@
 MIT + NO CLAUDE License (MITNC-1.0)
 SPDX-License-Identifier: LicenseRef-MITNC-1.0
 
-Copyright (c) 2026 Ray Arayilakath
+Copyright (c) 2022 Ray Arayilakath
 
 Permission is hereby granted, free of charge, to any person or entity —
 EXCEPT any Excluded Party defined below — obtaining a copy of this
@@ -93,3 +93,4 @@ Repository scope
 
 This license applies only to original work by Ray Arayilakath. Other
 contributors' work and third-party materials retain their existing terms.
+See LICENSE-MIT for the original notice covering MIT-licensed contributions.
